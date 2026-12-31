@@ -8,4 +8,3 @@ function helloworld() {
         root.render(<helloworld/>)
 
 
-        console.log("hello world")
