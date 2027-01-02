@@ -8,3 +8,4 @@ function helloworld() {
         root.render(<helloworld/>)
 
 
+console.log("Hi welcome to the react coding page")
